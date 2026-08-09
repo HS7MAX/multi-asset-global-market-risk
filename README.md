@@ -1,10 +1,10 @@
 # Multi-Asset Global Market Risk & Portfolio VaR Analytics Engine
 
-A quantitative risk engine built in Python to evaluate 1-day downside tail risk across international equities and commodities using approximately 5 years of daily market data.
+A quantitative risk framework built in Python to evaluate 1-day downside tail risk across international equities and commodities using approximately 5 years of daily market data.
 
 ## Portfolio Composition
 
-$1,000,000 portfolio:
+**$1,000,000 Portfolio**
 
 - **S&P 500 (`^GSPC`)** — 35%
 - **NIFTY 50 (`^NSEI`)** — 35%
@@ -13,14 +13,15 @@ $1,000,000 portfolio:
 
 ## Empirical Risk Metrics
 
-95% confidence level, 1-day horizon.
+**Confidence Level:** 95%  
+**Risk Horizon:** 1 Trading Day
 
-| Risk Metric | Methodology | Portfolio Loss ($) |
-|---|---|---:|
-| Parametric VaR | Variance-Covariance / Gaussian | $[EXACT PARAMETRIC VALUE] |
-| Historical VaR | Historical 5th Percentile | $[EXACT HISTORICAL VALUE] |
-| Monte Carlo VaR | 10,000 Simulated Scenarios | $[EXACT MONTE CARLO VALUE] |
-| Historical CVaR / ES | Average Loss Beyond VaR | $[EXACT CVAR VALUE] |
+| Risk Metric | Methodology |
+|---|---|
+| **Parametric VaR** | Variance-Covariance / Gaussian |
+| **Historical VaR** | Historical 5th Percentile |
+| **Monte Carlo VaR** | 10,000 Simulated Scenarios |
+| **Historical CVaR / ES** | Average Loss Beyond VaR |
 
 ## Key Findings
 
